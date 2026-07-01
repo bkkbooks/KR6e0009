@@ -1,0 +1,42 @@
+canonical_identifier: bkk:krp/KR6e0009/v1
+canonical_location: https://kanripo.org/bkk/KR6e0009/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 華嚴經疏卷第三
+  identifiers:
+    alt_id:
+    - T85n2757
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T85/T85n2757.xml
+    old_id: T85n2757
+  edition:
+    short: bkk
+editions:
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6e0009_000.yaml, hash: 'sha256:bac2688e597f7f1a38d49a2e5f621a696e77c20e8cd49f1d236c6254f7d70587'}
+  - {seq: 3, filename: KR6e0009_003.yaml, hash: 'sha256:61ac1eb3881ec418eee7e1a4fdf7569b02a026368e8a05376800b58c1abc136f'}
+  markers:
+  - {seq: 3, role: markers, filename: assets/KR6e0009_003.markers.yaml, hash: 'sha256:d5dc9c12c10556ed80211484abae8931a991c4fd8d1a6711dbab88dbe79dd914'}
+table_of_contents:
+- ref:
+    seq: 3
+    marker_id: KR6e0009_T_003-juan-start
+    span:
+    - body
+    - 0
+    - 2193
+  label: 花嚴經疏卷第三
+  type: juan
+  level: 1
+hash: sha256:28fd8c03c18f88bb2cc6e4dbd35e73a492fb1676a91c1bf75e6e588cc667eea8
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
