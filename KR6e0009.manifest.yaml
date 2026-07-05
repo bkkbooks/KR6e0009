@@ -22,9 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6e0009_000.yaml, hash: 'sha256:bac2688e597f7f1a38d49a2e5f621a696e77c20e8cd49f1d236c6254f7d70587'}
-  - {seq: 3, filename: KR6e0009_003.yaml, hash: 'sha256:61ac1eb3881ec418eee7e1a4fdf7569b02a026368e8a05376800b58c1abc136f'}
+  - {seq: 3, filename: KR6e0009_003.yaml, hash: 'sha256:78a27f1e551636156f860583a827cd3e200f1cf13191444971b2970031017162'}
   markers:
-  - {seq: 3, role: markers, filename: assets/KR6e0009_003.markers.yaml, hash: 'sha256:d5dc9c12c10556ed80211484abae8931a991c4fd8d1a6711dbab88dbe79dd914'}
+  - {seq: 0, role: markers, filename: assets/KR6e0009_000.markers.yaml, hash: 'sha256:b72cf0dbec7f9c60f70669670d06d08a63164d6038fc07efca25d8571712fafb'}
+  - {seq: 3, role: markers, filename: assets/KR6e0009_003.markers.yaml, hash: 'sha256:cbea89712b6ae4e040747023fbe09153281b4cbd5d4b1eed4284bc7753d0baf2'}
 table_of_contents:
 - ref:
     seq: 3
@@ -36,7 +37,4 @@ table_of_contents:
   label: 花嚴經疏卷第三
   type: juan
   level: 1
-hash: sha256:28fd8c03c18f88bb2cc6e4dbd35e73a492fb1676a91c1bf75e6e588cc667eea8
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:904e7a66d8f03f951eeb4bb7899bed17c1ce4def09a6406f776f34a7469e7b1d
