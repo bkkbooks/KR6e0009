@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6e0009/v1
 canonical_location: https://kanripo.org/bkk/KR6e0009/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 華嚴經疏卷第三
   identifiers:
@@ -22,10 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6e0009_000.yaml, hash: 'sha256:bac2688e597f7f1a38d49a2e5f621a696e77c20e8cd49f1d236c6254f7d70587'}
-  - {seq: 3, filename: KR6e0009_003.yaml, hash: 'sha256:78a27f1e551636156f860583a827cd3e200f1cf13191444971b2970031017162'}
+  - {seq: 3, filename: KR6e0009_003.yaml, hash: 'sha256:cc778bffbe89f58714d214d6b2fa99957d74fc29465ca7fd20a7d1b0687b12bd'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6e0009_000.markers.yaml, hash: 'sha256:b72cf0dbec7f9c60f70669670d06d08a63164d6038fc07efca25d8571712fafb'}
-  - {seq: 3, role: markers, filename: assets/KR6e0009_003.markers.yaml, hash: 'sha256:cbea89712b6ae4e040747023fbe09153281b4cbd5d4b1eed4284bc7753d0baf2'}
+  - {seq: 3, role: markers, filename: assets/KR6e0009_003.markers.yaml, hash: 'sha256:ca61daa8e487de38fd36d741b1166bd8b41ca804ba0d5449a8b6b729cfc830d0'}
 table_of_contents:
 - ref:
     seq: 3
@@ -37,4 +37,7 @@ table_of_contents:
   label: 花嚴經疏卷第三
   type: juan
   level: 1
-hash: sha256:904e7a66d8f03f951eeb4bb7899bed17c1ce4def09a6406f776f34a7469e7b1d
+hash: sha256:e2f58a5a798ae68ed88dd1e3d0f668510fd975f84ba8b3c4e8980234499fc448
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
